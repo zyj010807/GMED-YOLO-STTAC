@@ -31,11 +31,6 @@ For defect detection, the released image-label pairs are organized as follows:
 - `datasets/images/val` and `datasets/labels/val`: 891 pairs.
 - `datasets/images/test` and `datasets/labels/test`: 1,782 pairs.
 
-For defect counting, the 150 videos are organized as follows:
-
-- `datasets/counting/calibration`: 60 calibration videos.
-- `datasets/counting/locked_test`: 90 locked-test videos.
-
 ## Environment
 
 The experiments used Ultralytics 8.4.41 with Python 3.11.14, PyTorch 2.9.1, and CUDA 12.8. Install the required
